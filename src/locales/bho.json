@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "stations": "स्टेशन", "safety": "सुरक्षा", "lostFound": "हेरइल-पावल",
+    "signIn": "साइन इन करीं", "signOut": "साइन आउट", "language": "भाषा"
+  },
+  "common": {
+    "search": "खोजीं", "back": "वापस", "submit": "जमा करीं", "cancel": "रद्द",
+    "loading": "लोड होखत बा…", "browseAll": "सब देखीं", "exploreStations": "स्टेशन देखीं",
+    "openMap": "नक्शा खोलीं", "navigate": "रास्ता देखाईं", "available": "उपलब्ध", "away": "दूर",
+    "tagline": "इंतज़ार से पहिले आपन स्टेशन जानीं"
+  },
+  "home": {
+    "badge": "लाइव डेटा",
+    "title": "इंतज़ार से पहिले आपन स्टेशन जानीं",
+    "subtitle": "स्टेशनसेंस भारत के व्यस्त रेलवे स्टेशनन पे लाउंज, लॉकर, शौचालय आ बइठे के जगह देखावेला।",
+    "searchPlaceholder": "स्टेशन, कोड भा शहर खोजीं",
+    "features": {
+      "map": { "title": "सुविधा नक्शा", "desc": "हर सुविधा खातिर मार्कर।" },
+      "live": { "title": "लाइव उपलब्धता", "desc": "सही संख्या देखीं।" },
+      "price": { "title": "साफ कीमत", "desc": "पहिले से कीमत जानीं।" },
+      "safety": { "title": "सुरक्षा पहिले", "desc": "हर स्टेशन खातिर आपातकालीन संपर्क।" }
+    }
+  },
+  "stations": {
+    "title": "स्टेशन", "subtitle": "सुविधा, उपलब्धता आ नक्शा खातिर स्टेशन चुनीं।",
+    "searchPlaceholder": "स्टेशन के नाम, कोड भा शहर से खोजीं",
+    "noMatch": "\"{{q}}\" खातिर कवनो स्टेशन नइखे।"
+  },
+  "facility": { "Lounge": "लाउंज", "Locker": "लॉकर", "Washroom": "शौचालय", "Seating": "बइठे के जगह", "unknown": "उपलब्धता पता नइखे" },
+  "crowd": { "label": "भीड़", "Low": "कम", "Medium": "मध्यम", "High": "जादा" },
+  "safety": {
+    "title": "सुरक्षा आ मदद",
+    "subtitle": "यात्रियन खातिर ज़रूरी आपातकालीन संपर्क।",
+    "emergencyContacts": "आपातकालीन संपर्क",
+    "helpDesk": "स्टेशन हेल्प डेस्क",
+    "helpDeskBody": "हेल्प डेस्क प्लेटफार्म 1 के लगे बा।",
+    "feedbackTitle": "आपन राय बताईं",
+    "feedbackSub": "स्टेशनसेंस के बेहतर बनावे में मदद करीं।",
+    "rating": "रेटिंग",
+    "messagePlaceholder": "आपन संदेश…",
+    "send": "राय भेजीं",
+    "sending": "भेजल जात बा…",
+    "alert": "आपातकाल में नीचे के नंबर पर फोन करीं — कवनो फोन से मुफ्त।"
+  },
+  "login": {
+    "title": "साइन इन करीं", "subtitle": "हमनी के कुछ जानकारी चाहीं।",
+    "name": "नाम", "email": "ईमेल", "phone": "फोन",
+    "namePlaceholder": "रउरा के पूरा नाम", "emailPlaceholder": "you@example.com", "phonePlaceholder": "+91 98765 43210",
+    "continue": "आगे बढ़ीं", "signingIn": "साइन इन हो रहल बा…", "back": "होम पर वापस"
+  },
+  "lostFound": {
+    "title": "हेरइल आ पावल",
+    "subtitle": "हेरइल चीज़ के रिपोर्ट करीं भा दोसरा यात्री के पावल चीज़ देखीं।",
+    "tabs": { "lost": "हेरइल चीज़", "found": "पावल चीज़", "report": "रिपोर्ट" },
+    "reportLost": "हेरइल चीज़ के रिपोर्ट करीं",
+    "reportFound": "पावल चीज़ के रिपोर्ट करीं",
+    "search": "नाम भा विवरण से खोजीं",
+    "filterStation": "सब स्टेशन",
+    "filterType": "सब प्रकार",
+    "fields": {
+      "itemName": "चीज़ के नाम", "itemType": "प्रकार", "description": "विवरण", "image": "फोटो",
+      "station": "स्टेशन", "platform": "प्लेटफार्म", "coach": "कोच", "datetime": "तारीख आ समय",
+      "contact": "संपर्क", "locationNote": "कहाँ मिलल?"
+    },
+    "status": { "Lost": "हेरइल", "Found": "मिलल", "Claimed": "दावा कइल", "Under Verification": "जांच में" },
+    "noResults": "अबहीं ले कवनो चीज़ के रिपोर्ट नइखे।",
+    "possibleMatch": "संभावित मिलान मिलल",
+    "possibleMatches": "रउरा के रिपोर्ट खातिर {{count}} संभावित मिलान",
+    "submitting": "जमा हो रहल बा…",
+    "submitted": "रिपोर्ट हो गइल। धन्यवाद!",
+    "viewOnMap": "नक्शा पर देखीं",
+    "selectType": "प्रकार चुनीं",
+    "types": { "Bag": "बैग", "Phone": "फोन", "Wallet": "बटुआ", "Keys": "चाभी", "Documents": "कागज़ात", "Electronics": "इलेक्ट्रॉनिक्स", "Clothing": "कपड़ा", "Jewellery": "गहना", "Other": "दोसर" }
+  }
+}

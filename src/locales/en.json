@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "stations": "Stations",
+    "safety": "Safety",
+    "lostFound": "Lost & Found",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "language": "Language"
+  },
+  "common": {
+    "search": "Search",
+    "back": "Back",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "browseAll": "Browse all",
+    "exploreStations": "Explore stations",
+    "openMap": "Open map",
+    "navigate": "Navigate",
+    "available": "available",
+    "away": "away",
+    "tagline": "Know your station before you wait"
+  },
+  "home": {
+    "badge": "Live facility data",
+    "title": "Know Your Station Before You Wait",
+    "subtitle": "StationSense shows you what's available at India's busiest railway stations — lounges, lockers, washrooms and seating — right when you need them.",
+    "searchPlaceholder": "Search station, code or city (e.g. Delhi, NDLS)",
+    "features": {
+      "map": { "title": "Facility Map", "desc": "Interactive map with markers for every facility." },
+      "live": { "title": "Live Availability", "desc": "See exact numbers — 8 / 20 lounges, 3 / 10 lockers." },
+      "price": { "title": "Transparent Pricing", "desc": "Know costs upfront, no surprises at the counter." },
+      "safety": { "title": "Safety First", "desc": "Emergency contacts and help-desk info for every station." }
+    }
+  },
+  "stations": {
+    "title": "Stations",
+    "subtitle": "Pick a station to see facilities, availability and the map.",
+    "searchPlaceholder": "Search by station name, code or city",
+    "noMatch": "No stations match \"{{q}}\"."
+  },
+  "facility": {
+    "Lounge": "Lounge",
+    "Locker": "Locker",
+    "Washroom": "Washroom",
+    "Seating": "Seating",
+    "unknown": "Availability unknown"
+  },
+  "crowd": {
+    "label": "Crowd",
+    "Low": "Low",
+    "Medium": "Medium",
+    "High": "High"
+  },
+  "safety": {
+    "title": "Safety & Help",
+    "subtitle": "Important emergency contacts and help-desk info for travellers.",
+    "emergencyContacts": "Emergency contacts",
+    "helpDesk": "Station help desk",
+    "helpDeskBody": "Help desks are located on the main concourse near platform 1. Look for officials in dark blue uniforms or visit the \"May I Help You\" booth. Lost & found is handled by the RPF office.",
+    "feedbackTitle": "Share your feedback",
+    "feedbackSub": "Help us improve StationSense — what worked, what didn't?",
+    "rating": "Rating",
+    "messagePlaceholder": "Your message…",
+    "send": "Send feedback",
+    "sending": "Sending…",
+    "alert": "In an emergency, dial the numbers below — they're free from any phone."
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "We just need a few details so we can save your session.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "namePlaceholder": "Your full name",
+    "emailPlaceholder": "you@example.com",
+    "phonePlaceholder": "+91 98765 43210",
+    "continue": "Continue",
+    "signingIn": "Signing in…",
+    "back": "Back to home"
+  },
+  "lostFound": {
+    "title": "Lost & Found",
+    "subtitle": "Report a lost item or browse items found by other travellers.",
+    "tabs": { "lost": "Lost Items", "found": "Found Items", "report": "Report" },
+    "reportLost": "Report lost item",
+    "reportFound": "Report found item",
+    "search": "Search by item name or description",
+    "filterStation": "All stations",
+    "filterType": "All types",
+    "fields": {
+      "itemName": "Item name",
+      "itemType": "Item type",
+      "description": "Description",
+      "image": "Image",
+      "station": "Station",
+      "platform": "Platform",
+      "coach": "Coach",
+      "datetime": "Date & time",
+      "contact": "Contact info",
+      "locationNote": "Where was it found?"
+    },
+    "status": {
+      "Lost": "Lost",
+      "Found": "Found",
+      "Claimed": "Claimed",
+      "Under Verification": "Under Verification"
+    },
+    "noResults": "No items reported yet.",
+    "possibleMatch": "Possible Match Found",
+    "possibleMatches": "{{count}} possible match(es) for your report",
+    "submitting": "Submitting…",
+    "submitted": "Reported. Thank you!",
+    "viewOnMap": "View on map",
+    "selectType": "Select type",
+    "types": {
+      "Bag": "Bag",
+      "Phone": "Phone",
+      "Wallet": "Wallet",
+      "Keys": "Keys",
+      "Documents": "Documents",
+      "Electronics": "Electronics",
+      "Clothing": "Clothing",
+      "Jewellery": "Jewellery",
+      "Other": "Other"
+    }
+  }
+}
